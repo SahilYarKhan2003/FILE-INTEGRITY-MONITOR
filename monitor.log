@@ -1,0 +1,4 @@
+2026-06-29 12:11:57,079 | INFO | 2026-06-29 12:11:57 [+] New File : test.txt
+2026-06-29 12:12:20,632 | INFO | 2026-06-29 12:12:20 [\u2713] File Unchanged : test.txt
+2026-06-29 12:12:49,229 | INFO | 2026-06-29 12:12:49 [!] File Modified : test.txt
+2026-06-29 12:13:18,055 | WARNING | 2026-06-29 12:13:18 [-] File Deleted : test.txt
